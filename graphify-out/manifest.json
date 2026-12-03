@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/BrandBanner.tsx": {
-    "mtime": 1788612216.9310489,
-    "seen": 1796291763.1634471,
-    "ast_hash": "d5cf079e750581dd691631e902200ab3",
+    "mtime": 1796296462.0598729,
+    "seen": 1796296566.830029,
+    "ast_hash": "2fad5972ca9a0421970c3e8515a0d4c4",
     "semantic_hash": ""
   },
   "src/components/sections/CtaBand.tsx": {
@@ -222,9 +222,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/Hero.tsx": {
-    "mtime": 1788603179.9015927,
-    "seen": 1796291763.16345,
-    "ast_hash": "7e6fa2cea2d56e98910740f5ae5d60f0",
+    "mtime": 1796296523.98699,
+    "seen": 1796296566.8300328,
+    "ast_hash": "7cf54acb5f2d8bfed9a569a45c4d8116",
     "semantic_hash": ""
   },
   "src/components/sections/Process.tsx": {
@@ -438,9 +438,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/theme.spec.ts": {
-    "mtime": 1788601001.8899138,
-    "seen": 1796291763.163466,
-    "ast_hash": "4a2539c39dfd666f21d57fe506ee9e48",
+    "mtime": 1796296451.058716,
+    "seen": 1796296566.830059,
+    "ast_hash": "8e5872e12a538184e1d5ac8cf1f5bd61",
     "semantic_hash": ""
   },
   "tests/unit/api-book.test.ts": {
@@ -708,9 +708,69 @@
     "semantic_hash": ""
   },
   "history/2026-12-03.md": {
-    "mtime": 1796292988.0235312,
-    "seen": 1796292988.9179509,
-    "ast_hash": "f892e21108817ec547adb56259c83d02",
+    "mtime": 1796296566.3012588,
+    "seen": 1796296566.8300722,
+    "ast_hash": "a06c72b5ac2abbfab4528980efa16cf1",
+    "semantic_hash": ""
+  },
+  "tests/e2e/hero.spec.ts": {
+    "mtime": 1796296446.436293,
+    "seen": 1796296566.8300521,
+    "ast_hash": "6a7c6438ea879397d97fbc0a9ee79c82",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/plans/2026-12-03-hero-video.md": {
+    "mtime": 1796296430.4610674,
+    "seen": 1796296566.830069,
+    "ast_hash": "24ea18671c64e5a5f0c36ff8b3a2ec91",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-12-03-hero-video-design.md": {
+    "mtime": 1796295784.8277757,
+    "seen": 1796296566.83007,
+    "ast_hash": "571035c17299d1e8ed9a68da69eb3f69",
+    "semantic_hash": ""
+  },
+  "public/images/Clean-flat-brand-logo-lockup-on-a-pure-s.png": {
+    "mtime": 1796295425.4738016,
+    "seen": 1796296566.830076,
+    "ast_hash": "e8124053db87b736b38ac15c5155887a",
+    "semantic_hash": ""
+  },
+  "public/images/Recreate-the-reference-brand-image-as-a.png": {
+    "mtime": 1796295246.9771888,
+    "seen": 1796296566.830077,
+    "ast_hash": "06ed81201dec3e56b58e774f54292c19",
+    "semantic_hash": ""
+  },
+  "public/images/logo-image.png": {
+    "mtime": 1796296015.8902762,
+    "seen": 1796296566.830084,
+    "ast_hash": "5c7a691b74839fc1e37059b33845805b",
+    "semantic_hash": ""
+  },
+  "public/images/white-banner-image.png": {
+    "mtime": 1796295576.870762,
+    "seen": 1796296566.830085,
+    "ast_hash": "50958c7f15dac1b274f0693657d2d0a1",
+    "semantic_hash": ""
+  },
+  "public/videos/hero-repair-poster.jpg": {
+    "mtime": 1796296446.4280152,
+    "seen": 1796296566.830086,
+    "ast_hash": "f4ddc05a729b6062ccc8de631ee33531",
+    "semantic_hash": ""
+  },
+  "public/images/white-banner-animated.mp4": {
+    "mtime": 1796296527.838288,
+    "seen": 1796296566.8300889,
+    "ast_hash": "3dfa748917db065687f845401f0739ed",
+    "semantic_hash": ""
+  },
+  "public/videos/hero-repair.mp4": {
+    "mtime": 1796296437.8299558,
+    "seen": 1796296566.83009,
+    "ast_hash": "541e223a46370f94f3f15cd13cf086b2",
     "semantic_hash": ""
   },
   "package-lock.json": {

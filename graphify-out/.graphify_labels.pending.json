@@ -9,7 +9,7 @@
   "7": "File Structure",
   "8": "compilerOptions",
   "9": "index.ts",
-  "10": "Button",
+  "10": "Button.tsx",
   "11": "FaqSection.tsx",
   "12": "1. What Apple actually does (observed, not guessed)",
   "13": "dependencies",
@@ -24,5 +24,6 @@
   "22": "2026-09-04.md",
   "23": "2026-09-05.md",
   "24": "postcss.config.mjs",
-  "25": "testimonials.ts"
+  "25": "Hero repair video + new brand banner — design",
+  "26": "Review Focus"
 }

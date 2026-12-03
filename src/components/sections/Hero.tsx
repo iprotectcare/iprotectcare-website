@@ -1,15 +1,14 @@
 "use client";
 
-import Image from "next/image";
-import { useRef } from "react";
+import { useEffect, useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { Button } from "@/components/ui/Button";
 import { business } from "@/content/business";
 import { hero, trustStrip } from "@/content/site";
 
 /**
- * Hero (spec §4): display headline, one-line promise, dual CTA, device
- * visual drifting slower than the page and softening as it leaves (§6),
+ * Hero (spec §4): display headline, one-line promise, dual CTA, macro
+ * repair video drifting slower than the page and softening as it leaves (§6),
  * and the trust strip.
  */
 export function Hero() {
@@ -21,6 +20,16 @@ export function Hero() {
   });
   const y = useTransform(scrollYProgress, [0, 1], [0, 80]);
   const opacity = useTransform(scrollYProgress, [0, 0.8], [1, 0.2]);
+  const videoRef = useRef<HTMLVideoElement>(null);
+
+  // Started from JS rather than the autoplay attribute, so visitors who ask
+  // for reduced motion only ever see the poster frame.
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+    if (reduced) video.pause();
+    else video.play().catch(() => {});
+  }, [reduced]);
 
   return (
     <div ref={ref} className="relative overflow-hidden bg-surface">
@@ -34,13 +43,14 @@ export function Hero() {
         }}
       />
       <div className="mx-auto grid max-w-[1200px] items-center gap-12 px-5 pb-16 pt-14 sm:px-8 md:grid-cols-[1.1fr_0.9fr] md:pb-24 md:pt-20">
-        <div>
+        {/* container: the headline sizes to this column so it stays on two lines */}
+        <div className="@container">
           <motion.h1
             initial={reduced ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, ease: [0.25, 0.1, 0.25, 1] }}
             className="font-semibold tracking-tight text-balance"
-            style={{ fontSize: "var(--text-display)", lineHeight: 1.05 }}
+            style={{ fontSize: "min(var(--text-display), 11.4cqi)", lineHeight: 1.05 }}
           >
             {hero.headline}
           </motion.h1>
@@ -80,19 +90,21 @@ export function Hero() {
           </motion.ul>
         </div>
 
-        {/* Device visual — swap the file in public/images/devices/ to rebrand */}
+        {/* Macro repair ad (silent copy of the owner's 15 s spot) */}
         <motion.div
           style={reduced ? undefined : { y, opacity }}
-          className="relative mx-auto w-full max-w-sm overflow-hidden rounded-3xl border border-hairline"
+          className="relative w-full overflow-hidden rounded-3xl border border-hairline bg-black shadow-2xl"
         >
-          <Image
-            src="/images/devices/iphone.jpg"
-            alt="Three iPhones seen from the back and side"
-            width={744}
-            height={1488}
-            priority
-            sizes="(min-width: 768px) 24rem, 80vw"
-            className="aspect-[4/5] w-full object-cover object-bottom"
+          <video
+            ref={videoRef}
+            aria-label="Close-up of a technician repairing an Apple logic board"
+            className="aspect-[16/10] w-full object-cover"
+            src="/videos/hero-repair.mp4"
+            poster="/videos/hero-repair-poster.jpg"
+            muted
+            loop
+            playsInline
+            preload="metadata"
           />
         </motion.div>
       </div>

@@ -22,6 +22,10 @@ test.describe("theme", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Your Apple device, fixed right." })).toBeVisible();
     await expect(page.getByText("Six promises, kept from day one")).toBeVisible();
+    // the hero video shows its still frame and never autoplays
+    const video = page.locator('video[aria-label*="repair"]');
+    await expect(video).toHaveAttribute("poster", "/videos/hero-repair-poster.jpg");
+    await expect(video).not.toHaveAttribute("autoplay", /.*/);
     await context.close();
   });
 });
