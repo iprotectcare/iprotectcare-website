@@ -18,7 +18,7 @@ test.describe("mobile", () => {
     await page.getByRole("navigation", { name: "Mobile" }).getByRole("link", { name: "iPhone Repair" }).click();
     await expect(page).toHaveURL(/\/iphone-repair$/);
     await expect(
-      page.getByRole("heading", { name: "iPhone repair in Koramangala" }),
+      page.getByRole("heading", { level: 1, name: "iPhone repair", exact: true }),
     ).toBeVisible();
   });
 });

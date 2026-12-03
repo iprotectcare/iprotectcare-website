@@ -4,7 +4,7 @@ export const ipad: Device = {
   slug: "ipad-repair",
   name: "iPad",
   navLabel: "iPad Repair",
-  heroTitle: "iPad repair in Koramangala",
+  heroTitle: "iPad repair",
   heroSub:
     "Screens, batteries and charging faults for every iPad — base, mini, Air and Pro — with free diagnosis and a fixed quote.",
   formDeviceType: "iPad",

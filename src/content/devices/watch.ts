@@ -4,7 +4,7 @@ export const watch: Device = {
   slug: "apple-watch-repair",
   name: "Apple Watch",
   navLabel: "Apple Watch Repair",
-  heroTitle: "Apple Watch repair in Koramangala",
+  heroTitle: "Apple Watch repair",
   heroSub:
     "Cracked screens, worn batteries and water damage on every Apple Watch from Series 3 to Ultra — free diagnosis first.",
   formDeviceType: "Apple Watch",

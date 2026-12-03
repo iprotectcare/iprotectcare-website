@@ -4,7 +4,7 @@ export const macbook: Device = {
   slug: "macbook-repair",
   name: "MacBook",
   navLabel: "MacBook Repair",
-  heroTitle: "MacBook repair in Koramangala",
+  heroTitle: "MacBook repair",
   heroSub:
     "Screens, batteries, keyboards and logic boards for MacBook Air and Pro — Intel and Apple silicon — with free diagnosis first.",
   formDeviceType: "MacBook",

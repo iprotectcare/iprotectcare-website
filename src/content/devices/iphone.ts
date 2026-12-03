@@ -4,7 +4,7 @@ export const iphone: Device = {
   slug: "iphone-repair",
   name: "iPhone",
   navLabel: "iPhone Repair",
-  heroTitle: "iPhone repair in Koramangala",
+  heroTitle: "iPhone repair",
   heroSub:
     "Cracked screens, worn batteries, charging faults and more — diagnosed free, quoted upfront, and often fixed the same day.",
   formDeviceType: "iPhone",
