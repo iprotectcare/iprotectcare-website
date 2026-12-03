@@ -9,11 +9,11 @@
   "7": "File Structure",
   "8": "compilerOptions",
   "9": "index.ts",
-  "10": "Button.tsx",
-  "11": "content.test.ts",
+  "10": "Button",
+  "11": "FaqSection.tsx",
   "12": "1. What Apple actually does (observed, not guessed)",
   "13": "dependencies",
-  "14": "react",
+  "14": "vite-tsconfig-paths",
   "15": "google-reviews.ts",
   "16": "eslint.config.mjs",
   "17": "scripts",
@@ -23,5 +23,6 @@
   "21": "2026-09-03.md",
   "22": "2026-09-04.md",
   "23": "2026-09-05.md",
-  "24": "postcss.config.mjs"
+  "24": "postcss.config.mjs",
+  "25": "testimonials.ts"
 }

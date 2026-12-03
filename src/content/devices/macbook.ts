@@ -19,6 +19,8 @@ export const macbook: Device = {
     "MacBook Air 15″ (M2, 2023)",
     "MacBook Air 13″ / 15″ (M3, 2024)",
     "MacBook Air 13″ / 15″ (M4, 2025)",
+    "MacBook Air 13″ / 15″ (M5, 2026)",
+    "MacBook Neo (2026)",
     "MacBook Pro 13″ (2016–2020, Intel)",
     "MacBook Pro 13″ (M1, 2020)",
     "MacBook Pro 13″ (M2, 2022)",
@@ -29,6 +31,9 @@ export const macbook: Device = {
     "MacBook Pro 14″ / 16″ (M3 family, 2023)",
     "MacBook Pro 14″ / 16″ (M4 family, 2024)",
     "MacBook Pro 14″ (M5, 2025)",
+    "MacBook Pro 14″ / 16″ (M5 Pro/Max, 2026)",
+    "MacBook Pro 14″ (M6, 2026)",
+    "MacBook Pro with PROLED XDR display (2026)",
   ],
   repairs: [
     {

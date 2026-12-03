@@ -46,6 +46,10 @@ export const iphone: Device = {
     "iPhone 17 Pro",
     "iPhone 17 Pro Max",
     "iPhone Air",
+    "iPhone 17e",
+    "iPhone 18 Pro",
+    "iPhone 18 Pro Max",
+    "iPhone Duo",
   ],
   repairs: [
     {

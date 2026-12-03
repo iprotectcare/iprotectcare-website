@@ -1,10 +1,4 @@
 {
-  ".claude/settings.json": {
-    "mtime": 1796291721.2420845,
-    "seen": 1796291763.163428,
-    "ast_hash": "484b05562b4e75cdf17965894e6c273c",
-    "semantic_hash": ""
-  },
   "design-assets/reference/apple.com/manifest.json": {
     "mtime": 1788597421.37983,
     "seen": 1796291763.163431,
@@ -324,39 +318,39 @@
     "semantic_hash": ""
   },
   "src/content/devices/index.ts": {
-    "mtime": 1788623540.5132773,
-    "seen": 1796291763.163457,
+    "mtime": 1796292980.9708648,
+    "seen": 1796292988.9179242,
     "ast_hash": "3af794a7855588897e556a4430c50bcf",
     "semantic_hash": ""
   },
   "src/content/devices/ipad.ts": {
-    "mtime": 1788623477.0106754,
-    "seen": 1796291763.163458,
-    "ast_hash": "068190d03345d7d7265755f77560e425",
+    "mtime": 1796292980.971231,
+    "seen": 1796292988.9179251,
+    "ast_hash": "1668f164aa5924fe73b60dfc756eaff0",
     "semantic_hash": ""
   },
   "src/content/devices/iphone.ts": {
-    "mtime": 1788624023.645301,
-    "seen": 1796291763.163458,
-    "ast_hash": "62413ae43b6c9ac202f64d78251c248f",
+    "mtime": 1796292980.971554,
+    "seen": 1796292988.9179258,
+    "ast_hash": "818ef16ce180c7ffa177dcbaaddc8c17",
     "semantic_hash": ""
   },
   "src/content/devices/macbook.ts": {
-    "mtime": 1788603114.094355,
-    "seen": 1796291763.163459,
-    "ast_hash": "20258e7ae46b5e72b123912759694e73",
+    "mtime": 1796292980.971902,
+    "seen": 1796292988.9179258,
+    "ast_hash": "bcd517ef4b5cdf0a426ba35450e3015e",
     "semantic_hash": ""
   },
   "src/content/devices/types.ts": {
-    "mtime": 1788623541.9381657,
-    "seen": 1796291763.163459,
+    "mtime": 1796292980.9722862,
+    "seen": 1796292988.917927,
     "ast_hash": "1ab365d5d8a86e83f24978eeddde5cf0",
     "semantic_hash": ""
   },
   "src/content/devices/watch.ts": {
-    "mtime": 1788603120.639101,
-    "seen": 1796291763.16346,
-    "ast_hash": "4b4d5cf13a7982e55bce606fe989f47b",
+    "mtime": 1796292980.9726198,
+    "seen": 1796292988.917928,
+    "ast_hash": "09b3e61118648ac01d83ad2dd30b87fd",
     "semantic_hash": ""
   },
   "src/content/faq.ts": {
@@ -438,9 +432,9 @@
     "semantic_hash": ""
   },
   "tests/e2e/mobile.spec.ts": {
-    "mtime": 1788601001.8898005,
-    "seen": 1796291763.163466,
-    "ast_hash": "330ef3a58193b3fc17963c3d70414a3c",
+    "mtime": 1796292374.337395,
+    "seen": 1796292988.9179368,
+    "ast_hash": "8372eb6fe68887d0724939570a62ab3e",
     "semantic_hash": ""
   },
   "tests/e2e/theme.spec.ts": {
@@ -711,6 +705,12 @@
     "mtime": 1788612205.7645063,
     "seen": 1796291763.163487,
     "ast_hash": "e596329e28ab418753c7682d3855213a",
+    "semantic_hash": ""
+  },
+  "history/2026-12-03.md": {
+    "mtime": 1796292988.0235312,
+    "seen": 1796292988.9179509,
+    "ast_hash": "f892e21108817ec547adb56259c83d02",
     "semantic_hash": ""
   },
   "package-lock.json": {
