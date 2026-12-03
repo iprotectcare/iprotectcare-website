@@ -1,0 +1,722 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1796291721.2420845,
+    "seen": 1796291763.163428,
+    "ast_hash": "484b05562b4e75cdf17965894e6c273c",
+    "semantic_hash": ""
+  },
+  "design-assets/reference/apple.com/manifest.json": {
+    "mtime": 1788597421.37983,
+    "seen": 1796291763.163431,
+    "ast_hash": "67288f8d013b50e5d482e8205cf7dfc0",
+    "semantic_hash": ""
+  },
+  "design-assets/reference/icareindia.in/manifest.json": {
+    "mtime": 1788597421.381051,
+    "seen": 1796291763.163432,
+    "ast_hash": "66e203a81d84c7f101d021502db5bcbd",
+    "semantic_hash": ""
+  },
+  "design-assets/reference/icareservice.co.in/manifest.json": {
+    "mtime": 1788597421.3821664,
+    "seen": 1796291763.163433,
+    "ast_hash": "e462f6600c5ba7bfdf77fd10bb532acd",
+    "semantic_hash": ""
+  },
+  "eslint.config.mjs": {
+    "mtime": 1788601001.882429,
+    "seen": 1796291763.163434,
+    "ast_hash": "f1e80e839db34357a0e228efe227e759",
+    "semantic_hash": ""
+  },
+  "next.config.ts": {
+    "mtime": 1788601001.8826373,
+    "seen": 1796291763.163434,
+    "ast_hash": "9b77af189a21a7a64e4bd7a426f64176",
+    "semantic_hash": ""
+  },
+  "package.json": {
+    "mtime": 1788624691.2590923,
+    "seen": 1796291763.163435,
+    "ast_hash": "f91bca909e18d02be579185a9aa1195f",
+    "semantic_hash": ""
+  },
+  "playwright.config.ts": {
+    "mtime": 1788601001.8832698,
+    "seen": 1796291763.163435,
+    "ast_hash": "cde45f604632edaba6da7730fcbaf6af",
+    "semantic_hash": ""
+  },
+  "postcss.config.mjs": {
+    "mtime": 1788601001.8833535,
+    "seen": 1796291763.163436,
+    "ast_hash": "675899342e765a4d16acd75a53389101",
+    "semantic_hash": ""
+  },
+  "scripts/setup-google-reviews.sh": {
+    "mtime": 1788622049.35646,
+    "seen": 1796291763.163436,
+    "ast_hash": "f5c20118fb17f4e33a846e3d220278f1",
+    "semantic_hash": ""
+  },
+  "src/app/[device]/page.tsx": {
+    "mtime": 1788603154.4746463,
+    "seen": 1796291763.1634371,
+    "ast_hash": "53abf281818ea3f5213a7d34661821c1",
+    "semantic_hash": ""
+  },
+  "src/app/about/page.tsx": {
+    "mtime": 1788623548.243328,
+    "seen": 1796291763.1634371,
+    "ast_hash": "6b34bf762f638aea4d8df7942b113998",
+    "semantic_hash": ""
+  },
+  "src/app/api/book/route.ts": {
+    "mtime": 1788601001.8842564,
+    "seen": 1796291763.163438,
+    "ast_hash": "edd68ca34d6f8aaeeeccc62921864881",
+    "semantic_hash": ""
+  },
+  "src/app/book/page.tsx": {
+    "mtime": 1788601001.8843703,
+    "seen": 1796291763.163438,
+    "ast_hash": "a47cb8ec862875ae2d58385f0d96ddba",
+    "semantic_hash": ""
+  },
+  "src/app/contact/page.tsx": {
+    "mtime": 1788620923.0600297,
+    "seen": 1796291763.163439,
+    "ast_hash": "d53dc917cf8e4d2f150024ea8fb624a8",
+    "semantic_hash": ""
+  },
+  "src/app/faq/page.tsx": {
+    "mtime": 1788601001.884592,
+    "seen": 1796291763.163439,
+    "ast_hash": "df7bee6da5a52a995d22ec42a9b31343",
+    "semantic_hash": ""
+  },
+  "src/app/globals.css": {
+    "mtime": 1788601001.8848069,
+    "seen": 1796291763.1634402,
+    "ast_hash": "d20dcbbc12ae574432dcd5db78ba620d",
+    "semantic_hash": ""
+  },
+  "src/app/layout.tsx": {
+    "mtime": 1788616065.4697309,
+    "seen": 1796291763.1634402,
+    "ast_hash": "08583891358882e5c272a17333199bfc",
+    "semantic_hash": ""
+  },
+  "src/app/page.tsx": {
+    "mtime": 1788621293.696466,
+    "seen": 1796291763.1634402,
+    "ast_hash": "e168b4e7ee8ddaf8dcd87df7dea074ab",
+    "semantic_hash": ""
+  },
+  "src/app/privacy/page.tsx": {
+    "mtime": 1788601001.8851695,
+    "seen": 1796291763.163441,
+    "ast_hash": "c9bd47f6439c2412c40e2a6175a6eb7c",
+    "semantic_hash": ""
+  },
+  "src/app/robots.ts": {
+    "mtime": 1788601001.885251,
+    "seen": 1796291763.163441,
+    "ast_hash": "a897c8f5299bbe403b3a3d5f51834f46",
+    "semantic_hash": ""
+  },
+  "src/app/sitemap.ts": {
+    "mtime": 1788601001.8853374,
+    "seen": 1796291763.163442,
+    "ast_hash": "f77b9dc8cd06fb6fbd6605dfd321bafd",
+    "semantic_hash": ""
+  },
+  "src/app/terms/page.tsx": {
+    "mtime": 1788601001.8854475,
+    "seen": 1796291763.163442,
+    "ast_hash": "985c741d9d66ca555630ac67b666c3ae",
+    "semantic_hash": ""
+  },
+  "src/components/forms/BookRepairForm.tsx": {
+    "mtime": 1788624580.956743,
+    "seen": 1796291763.1634429,
+    "ast_hash": "567845c93d162fd1c23e0f4d58122cda",
+    "semantic_hash": ""
+  },
+  "src/components/layout/Footer.tsx": {
+    "mtime": 1788620919.7323537,
+    "seen": 1796291763.1634429,
+    "ast_hash": "8bc3c22a305f9793638c33a6916aaebd",
+    "semantic_hash": ""
+  },
+  "src/components/layout/Header.tsx": {
+    "mtime": 1788612418.2414434,
+    "seen": 1796291763.163444,
+    "ast_hash": "d9c52a5b484c60f59489e0b8b11e8672",
+    "semantic_hash": ""
+  },
+  "src/components/layout/MobileActionBar.tsx": {
+    "mtime": 1788616056.595944,
+    "seen": 1796291763.163444,
+    "ast_hash": "19cf2f3cb8f31091722bb2ed2b9c1710",
+    "semantic_hash": ""
+  },
+  "src/components/layout/NavDesktop.tsx": {
+    "mtime": 1788601001.886114,
+    "seen": 1796291763.163445,
+    "ast_hash": "359c4fc09f3e83207b388cb9319162b4",
+    "semantic_hash": ""
+  },
+  "src/components/layout/NavMobile.tsx": {
+    "mtime": 1788601001.8862152,
+    "seen": 1796291763.163445,
+    "ast_hash": "62833333e920e18460b297e02b4fb3d5",
+    "semantic_hash": ""
+  },
+  "src/components/layout/ThemeToggle.tsx": {
+    "mtime": 1788601001.8863137,
+    "seen": 1796291763.163446,
+    "ast_hash": "ab7d85c59518703218f358b9d0bb94c1",
+    "semantic_hash": ""
+  },
+  "src/components/layout/WhatsAppFab.tsx": {
+    "mtime": 1788620916.4560034,
+    "seen": 1796291763.163446,
+    "ast_hash": "59045356472203a7aed244550b23d889",
+    "semantic_hash": ""
+  },
+  "src/components/sections/BrandBanner.tsx": {
+    "mtime": 1788612216.9310489,
+    "seen": 1796291763.1634471,
+    "ast_hash": "d5cf079e750581dd691631e902200ab3",
+    "semantic_hash": ""
+  },
+  "src/components/sections/CtaBand.tsx": {
+    "mtime": 1788601001.8864465,
+    "seen": 1796291763.1634471,
+    "ast_hash": "a4c661576330fab5de660a74084ca888",
+    "semantic_hash": ""
+  },
+  "src/components/sections/DeviceGrid.tsx": {
+    "mtime": 1788623562.201343,
+    "seen": 1796291763.163448,
+    "ast_hash": "5dce4f83e959f42d982cc08094130399",
+    "semantic_hash": ""
+  },
+  "src/components/sections/FaqSection.tsx": {
+    "mtime": 1788601001.886639,
+    "seen": 1796291763.163448,
+    "ast_hash": "584f43e4b31c8bf67b2f5fdf83039230",
+    "semantic_hash": ""
+  },
+  "src/components/sections/FindUs.tsx": {
+    "mtime": 1788616071.6148145,
+    "seen": 1796291763.163448,
+    "ast_hash": "e150e66f57c7af40b04a17e81156cf8e",
+    "semantic_hash": ""
+  },
+  "src/components/sections/Gallery.tsx": {
+    "mtime": 1788625248.349311,
+    "seen": 1796291763.163449,
+    "ast_hash": "cf93c962a1f5d083942b0ffcdf41fe2f",
+    "semantic_hash": ""
+  },
+  "src/components/sections/GoogleReviews.tsx": {
+    "mtime": 1788625102.8410516,
+    "seen": 1796291763.163449,
+    "ast_hash": "06b754d1b2a2f1296e0aecfadf1473bf",
+    "semantic_hash": ""
+  },
+  "src/components/sections/Hero.tsx": {
+    "mtime": 1788603179.9015927,
+    "seen": 1796291763.16345,
+    "ast_hash": "7e6fa2cea2d56e98910740f5ae5d60f0",
+    "semantic_hash": ""
+  },
+  "src/components/sections/Process.tsx": {
+    "mtime": 1788601001.886936,
+    "seen": 1796291763.16345,
+    "ast_hash": "d759995b7eaa50cd641d599e863d747f",
+    "semantic_hash": ""
+  },
+  "src/components/sections/RepairCarousel.tsx": {
+    "mtime": 1788625010.6460967,
+    "seen": 1796291763.163451,
+    "ast_hash": "259e5c333b48e6b5743e66b4135d76d4",
+    "semantic_hash": ""
+  },
+  "src/components/sections/Testimonials.tsx": {
+    "mtime": 1788625104.215837,
+    "seen": 1796291763.163451,
+    "ast_hash": "2ccceac5572b445d331ef0f2b121a455",
+    "semantic_hash": ""
+  },
+  "src/components/sections/WhyUs.tsx": {
+    "mtime": 1788601001.8872154,
+    "seen": 1796291763.163452,
+    "ast_hash": "9a84c1d33fd7b89887e2d307e51aa2fd",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Accordion.tsx": {
+    "mtime": 1788601001.887335,
+    "seen": 1796291763.163452,
+    "ast_hash": "c2a00e0978415a54b29f94ded98cf080",
+    "semantic_hash": ""
+  },
+  "src/components/ui/BrandIcons.tsx": {
+    "mtime": 1788620908.062986,
+    "seen": 1796291763.1634529,
+    "ast_hash": "32b9e06059be3ffa84b96f052672dcae",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Button.tsx": {
+    "mtime": 1788601001.8874245,
+    "seen": 1796291763.1634529,
+    "ast_hash": "d56e86bedec58d4fe89b2ee310dd92ed",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Card.tsx": {
+    "mtime": 1788601001.8875084,
+    "seen": 1796291763.163454,
+    "ast_hash": "33be448fd40837f2a03a8e7afc8ca347",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Carousel.tsx": {
+    "mtime": 1788625100.7077458,
+    "seen": 1796291763.163454,
+    "ast_hash": "d95ba0c91a47748b3883c81c416b0b57",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Coverflow.tsx": {
+    "mtime": 1788625402.6489973,
+    "seen": 1796291763.163455,
+    "ast_hash": "4d9167d6926c7e1a7dbb84bcd5a7a34e",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Field.tsx": {
+    "mtime": 1788601001.8876712,
+    "seen": 1796291763.163455,
+    "ast_hash": "5521b01c7179fcc9cc14568bdf761fc3",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Icon.tsx": {
+    "mtime": 1788620925.053994,
+    "seen": 1796291763.163456,
+    "ast_hash": "d82e54ef2aa74dfb612e6967ab60a68c",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Reveal.tsx": {
+    "mtime": 1788601001.8878174,
+    "seen": 1796291763.163456,
+    "ast_hash": "ef74f8abc353fa7b8a46bbc417733391",
+    "semantic_hash": ""
+  },
+  "src/components/ui/Section.tsx": {
+    "mtime": 1788601001.887889,
+    "seen": 1796291763.163456,
+    "ast_hash": "ec7f99bbba0df25895c5f384445eb23d",
+    "semantic_hash": ""
+  },
+  "src/content/business.ts": {
+    "mtime": 1788618999.8804984,
+    "seen": 1796291763.163457,
+    "ast_hash": "b44b162b923584b134ef7b972f3c56de",
+    "semantic_hash": ""
+  },
+  "src/content/devices/index.ts": {
+    "mtime": 1788623540.5132773,
+    "seen": 1796291763.163457,
+    "ast_hash": "3af794a7855588897e556a4430c50bcf",
+    "semantic_hash": ""
+  },
+  "src/content/devices/ipad.ts": {
+    "mtime": 1788623477.0106754,
+    "seen": 1796291763.163458,
+    "ast_hash": "068190d03345d7d7265755f77560e425",
+    "semantic_hash": ""
+  },
+  "src/content/devices/iphone.ts": {
+    "mtime": 1788624023.645301,
+    "seen": 1796291763.163458,
+    "ast_hash": "62413ae43b6c9ac202f64d78251c248f",
+    "semantic_hash": ""
+  },
+  "src/content/devices/macbook.ts": {
+    "mtime": 1788603114.094355,
+    "seen": 1796291763.163459,
+    "ast_hash": "20258e7ae46b5e72b123912759694e73",
+    "semantic_hash": ""
+  },
+  "src/content/devices/types.ts": {
+    "mtime": 1788623541.9381657,
+    "seen": 1796291763.163459,
+    "ast_hash": "1ab365d5d8a86e83f24978eeddde5cf0",
+    "semantic_hash": ""
+  },
+  "src/content/devices/watch.ts": {
+    "mtime": 1788603120.639101,
+    "seen": 1796291763.16346,
+    "ast_hash": "4b4d5cf13a7982e55bce606fe989f47b",
+    "semantic_hash": ""
+  },
+  "src/content/faq.ts": {
+    "mtime": 1788623472.3692172,
+    "seen": 1796291763.16346,
+    "ast_hash": "13bbedcd6c038e3af737866eb9d1b190",
+    "semantic_hash": ""
+  },
+  "src/content/process.ts": {
+    "mtime": 1788601001.8887312,
+    "seen": 1796291763.1634612,
+    "ast_hash": "5a0cfd16edb7811820584532aec6e50c",
+    "semantic_hash": ""
+  },
+  "src/content/repairs.ts": {
+    "mtime": 1788623474.4809787,
+    "seen": 1796291763.1634612,
+    "ast_hash": "0e7af7ca6214b5acc300f2eabfe38317",
+    "semantic_hash": ""
+  },
+  "src/content/site.ts": {
+    "mtime": 1788623546.1180773,
+    "seen": 1796291763.1634612,
+    "ast_hash": "876e046cd6634d5ab2903c7974ee3dea",
+    "semantic_hash": ""
+  },
+  "src/content/testimonials.ts": {
+    "mtime": 1788601001.888962,
+    "seen": 1796291763.163462,
+    "ast_hash": "efaa77175c7609b3d9c89e1eb75115b5",
+    "semantic_hash": ""
+  },
+  "src/content/why-us.ts": {
+    "mtime": 1788623469.572999,
+    "seen": 1796291763.163462,
+    "ast_hash": "53ba5bbbf8f380d224e553076721e8fe",
+    "semantic_hash": ""
+  },
+  "src/lib/google-reviews.ts": {
+    "mtime": 1788621304.4346435,
+    "seen": 1796291763.1634629,
+    "ast_hash": "58b5fe50b078bedd5f3150533a1039d9",
+    "semantic_hash": ""
+  },
+  "src/lib/jsonld.ts": {
+    "mtime": 1788619004.9333048,
+    "seen": 1796291763.1634629,
+    "ast_hash": "aec5ce3f6b26e85de0349ee1efb6d9c5",
+    "semantic_hash": ""
+  },
+  "src/lib/notify.ts": {
+    "mtime": 1788601001.8892365,
+    "seen": 1796291763.1634638,
+    "ast_hash": "76726f937b0336d7c20501954088056b",
+    "semantic_hash": ""
+  },
+  "src/lib/schema.ts": {
+    "mtime": 1788624576.1690428,
+    "seen": 1796291763.1634638,
+    "ast_hash": "461017b55b5b2a85508e19262018b595",
+    "semantic_hash": ""
+  },
+  "src/lib/sheets.ts": {
+    "mtime": 1788624579.7061124,
+    "seen": 1796291763.163465,
+    "ast_hash": "9a71cc1635fe1c1b2556c605af5c3b4d",
+    "semantic_hash": ""
+  },
+  "src/lib/whatsapp.ts": {
+    "mtime": 1788624578.298087,
+    "seen": 1796291763.163465,
+    "ast_hash": "c910a4099cf1a6815c971d5b7c939659",
+    "semantic_hash": ""
+  },
+  "tests/e2e/book.spec.ts": {
+    "mtime": 1788601001.889702,
+    "seen": 1796291763.163466,
+    "ast_hash": "9783f2dfea5f2dc7c84e2bf90dc8586c",
+    "semantic_hash": ""
+  },
+  "tests/e2e/mobile.spec.ts": {
+    "mtime": 1788601001.8898005,
+    "seen": 1796291763.163466,
+    "ast_hash": "330ef3a58193b3fc17963c3d70414a3c",
+    "semantic_hash": ""
+  },
+  "tests/e2e/theme.spec.ts": {
+    "mtime": 1788601001.8899138,
+    "seen": 1796291763.163466,
+    "ast_hash": "4a2539c39dfd666f21d57fe506ee9e48",
+    "semantic_hash": ""
+  },
+  "tests/unit/api-book.test.ts": {
+    "mtime": 1788601001.8900487,
+    "seen": 1796291763.163467,
+    "ast_hash": "7933a2c9be838bac0a682c8b21cff8bf",
+    "semantic_hash": ""
+  },
+  "tests/unit/content.test.ts": {
+    "mtime": 1788623554.3981192,
+    "seen": 1796291763.163467,
+    "ast_hash": "f655aa8e9cf49d0ead570c81162b3f1b",
+    "semantic_hash": ""
+  },
+  "tests/unit/google-reviews.test.ts": {
+    "mtime": 1788619121.270422,
+    "seen": 1796291763.1634681,
+    "ast_hash": "8d9ce901233e5668c1a9224a61694eea",
+    "semantic_hash": ""
+  },
+  "tests/unit/launch.test.ts": {
+    "mtime": 1788601001.8902383,
+    "seen": 1796291763.1634681,
+    "ast_hash": "f35563b8f8c32f38be85594c18ed0717",
+    "semantic_hash": ""
+  },
+  "tests/unit/schema.test.ts": {
+    "mtime": 1788624560.9537747,
+    "seen": 1796291763.163469,
+    "ast_hash": "da05bf9fec2c2ebce3207fc09710a195",
+    "semantic_hash": ""
+  },
+  "tests/unit/whatsapp.test.ts": {
+    "mtime": 1788624564.462148,
+    "seen": 1796291763.163469,
+    "ast_hash": "43247841e6b25cb530b6143d42848051",
+    "semantic_hash": ""
+  },
+  "tsconfig.json": {
+    "mtime": 1788601001.890507,
+    "seen": 1796291763.16347,
+    "ast_hash": "0cf97a81150d3b8904f285780896980d",
+    "semantic_hash": ""
+  },
+  "vitest.config.ts": {
+    "mtime": 1788601001.8905888,
+    "seen": 1796291763.16347,
+    "ast_hash": "e4d8599d1e0f8c81681fb2657f53e610",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1796291721.2417905,
+    "seen": 1796291763.1634712,
+    "ast_hash": "dfe5fa7939121e96d61b54077cc9ab84",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1788624298.642,
+    "seen": 1796291763.1634712,
+    "ast_hash": "121b045aad089b970fe36382929d455b",
+    "semantic_hash": ""
+  },
+  "design-assets/README.md": {
+    "mtime": 1788597508.05643,
+    "seen": 1796291763.163472,
+    "ast_hash": "0c19b475c9534d8589541df0068dd8f4",
+    "semantic_hash": ""
+  },
+  "docs/guides/environment-variables.html": {
+    "mtime": 1788697619.7386599,
+    "seen": 1796291763.163472,
+    "ast_hash": "48891a05276123ad2671029d22f4ca76",
+    "semantic_hash": ""
+  },
+  "docs/guides/environment-variables.md": {
+    "mtime": 1788623125.2864528,
+    "seen": 1796291763.163473,
+    "ast_hash": "4b29bda1e249cc51762a31fd55f5b3b3",
+    "semantic_hash": ""
+  },
+  "docs/guides/missing-env-checklist.md": {
+    "mtime": 1788624362.04597,
+    "seen": 1796291763.163473,
+    "ast_hash": "d5d79863e9f252f70ef291796b5df09b",
+    "semantic_hash": ""
+  },
+  "docs/research/2026-09-05-apple-scroll-animations.md": {
+    "mtime": 1788594921.1415455,
+    "seen": 1796291763.1634738,
+    "ast_hash": "dc135aebb9c44d622b59da7b631a23a5",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/plans/2026-09-05-iprotectcare-website.md": {
+    "mtime": 1788601001.8823013,
+    "seen": 1796291763.1634738,
+    "ast_hash": "f66efb33549ed498dcba18c19a430888",
+    "semantic_hash": ""
+  },
+  "docs/superpowers/specs/2026-09-03-iprotectcare-website-design.md": {
+    "mtime": 1788458430.5876184,
+    "seen": 1796291763.163475,
+    "ast_hash": "469fe4ad8430151a54bfc1b9d144805b",
+    "semantic_hash": ""
+  },
+  "history/2026-09-03.md": {
+    "mtime": 1788594947.8786702,
+    "seen": 1796291763.163475,
+    "ast_hash": "ad387171c6eb230bbe4408afd59af6cf",
+    "semantic_hash": ""
+  },
+  "history/2026-09-04.md": {
+    "mtime": 1788594950.0811381,
+    "seen": 1796291763.163476,
+    "ast_hash": "b97774ba9cc1c390157f148b0fa0da6a",
+    "semantic_hash": ""
+  },
+  "history/2026-09-05.md": {
+    "mtime": 1788625451.8676043,
+    "seen": 1796291763.163476,
+    "ast_hash": "0fcf1c10e1a911475dae16e8c2893c77",
+    "semantic_hash": ""
+  },
+  "src/app/opengraph-image.alt.txt": {
+    "mtime": 1788612210.9891012,
+    "seen": 1796291763.163477,
+    "ast_hash": "a9daf6c936e091de22401cd7f070e001",
+    "semantic_hash": ""
+  },
+  "design-assets/Banner.png": {
+    "mtime": 1788612111.4969244,
+    "seen": 1796291763.163477,
+    "ast_hash": "9c77601859f96d1d018da08954a6a6e1",
+    "semantic_hash": ""
+  },
+  "design-assets/Brand-Name-Logo.jpg": {
+    "mtime": 1788612178.0,
+    "seen": 1796291763.163477,
+    "ast_hash": "91aad524ada269eab18d4c358243668d",
+    "semantic_hash": ""
+  },
+  "design-assets/Logo.jpg": {
+    "mtime": 1788612178.0,
+    "seen": 1796291763.163478,
+    "ast_hash": "c74a0523156c24f9ab5361c2127170ed",
+    "semantic_hash": ""
+  },
+  "public/file.svg": {
+    "mtime": 1788601001.8834662,
+    "seen": 1796291763.163478,
+    "ast_hash": "d09f95206c3fa0bb9bd9fefabfd0ea71",
+    "semantic_hash": ""
+  },
+  "public/globe.svg": {
+    "mtime": 1788601001.883563,
+    "seen": 1796291763.163479,
+    "ast_hash": "2aaafa6a49b6563925fe440891e32717",
+    "semantic_hash": ""
+  },
+  "public/images/banner.png": {
+    "mtime": 1788612205.7279327,
+    "seen": 1796291763.163479,
+    "ast_hash": "9c77601859f96d1d018da08954a6a6e1",
+    "semantic_hash": ""
+  },
+  "public/images/brand-name-logo.png": {
+    "mtime": 1788612410.614126,
+    "seen": 1796291763.16348,
+    "ast_hash": "efc1e5f28710e695c946cf3a0553d959",
+    "semantic_hash": ""
+  },
+  "public/images/devices/ipad.jpg": {
+    "mtime": 1788603075.1606138,
+    "seen": 1796291763.16348,
+    "ast_hash": "27a9ff14038d354f8e3075bc67dc2dd2",
+    "semantic_hash": ""
+  },
+  "public/images/devices/iphone-card.jpg": {
+    "mtime": 1788624013.2538915,
+    "seen": 1796291763.163481,
+    "ast_hash": "ed9141bef53d648b36c82fd55d3473f1",
+    "semantic_hash": ""
+  },
+  "public/images/devices/iphone.jpg": {
+    "mtime": 1788603075.1585236,
+    "seen": 1796291763.163481,
+    "ast_hash": "649f87b055f6a652aec13de45b7cdc42",
+    "semantic_hash": ""
+  },
+  "public/images/devices/macbook.jpg": {
+    "mtime": 1788603075.1626916,
+    "seen": 1796291763.1634822,
+    "ast_hash": "4480945fe80453e706aca3f2c1dc6c2a",
+    "semantic_hash": ""
+  },
+  "public/images/devices/watch.jpg": {
+    "mtime": 1788603075.1665418,
+    "seen": 1796291763.1634822,
+    "ast_hash": "7655a5845364cfe0452f4cb03cc44f28",
+    "semantic_hash": ""
+  },
+  "public/images/gallery/airpods-max-blue.png": {
+    "mtime": 1788621278.254638,
+    "seen": 1796291763.1634822,
+    "ast_hash": "b2a60bfee4ebbcb131db3bf0a15e8103",
+    "semantic_hash": ""
+  },
+  "public/images/gallery/airpods-max-orange.png": {
+    "mtime": 1788621278.2573802,
+    "seen": 1796291763.163483,
+    "ast_hash": "d347c651ad88ac0a83c22d68cbe52456",
+    "semantic_hash": ""
+  },
+  "public/images/gallery/macbook-side.jpg": {
+    "mtime": 1788621278.2599468,
+    "seen": 1796291763.163483,
+    "ast_hash": "9baede278accda08e6204eb0b5a676c9",
+    "semantic_hash": ""
+  },
+  "public/images/gallery/watch-bands.jpg": {
+    "mtime": 1788621278.262448,
+    "seen": 1796291763.1634839,
+    "ast_hash": "ebf340adb47c4baf736f2df3532afbfe",
+    "semantic_hash": ""
+  },
+  "public/images/logo.png": {
+    "mtime": 1788612410.5969608,
+    "seen": 1796291763.1634839,
+    "ast_hash": "69b467bed4cae6bb3235cb4da57220ef",
+    "semantic_hash": ""
+  },
+  "public/next.svg": {
+    "mtime": 1788601001.8836474,
+    "seen": 1796291763.1634848,
+    "ast_hash": "8e061864f388b47f33a1c3780831193e",
+    "semantic_hash": ""
+  },
+  "public/vercel.svg": {
+    "mtime": 1788601001.8837218,
+    "seen": 1796291763.1634848,
+    "ast_hash": "c0af2f507b369b085b35ef4bbe3bcf1e",
+    "semantic_hash": ""
+  },
+  "public/window.svg": {
+    "mtime": 1788601001.8837986,
+    "seen": 1796291763.163486,
+    "ast_hash": "a2760511c65806022ad20adf74370ff3",
+    "semantic_hash": ""
+  },
+  "src/app/apple-icon.png": {
+    "mtime": 1788612410.5761366,
+    "seen": 1796291763.163486,
+    "ast_hash": "cdf707e24dc122611a5c32acd70b4d58",
+    "semantic_hash": ""
+  },
+  "src/app/icon.png": {
+    "mtime": 1788612410.56221,
+    "seen": 1796291763.163487,
+    "ast_hash": "69b467bed4cae6bb3235cb4da57220ef",
+    "semantic_hash": ""
+  },
+  "src/app/opengraph-image.jpg": {
+    "mtime": 1788612205.7645063,
+    "seen": 1796291763.163487,
+    "ast_hash": "e596329e28ab418753c7682d3855213a",
+    "semantic_hash": ""
+  },
+  "package-lock.json": {
+    "mtime": 1788624691.3051932,
+    "seen": 1796291763.163487,
+    "ast_hash": "936b7b893f10c3f17258431f719b067b",
+    "semantic_hash": ""
+  }
+}
