@@ -83,6 +83,13 @@ describe("supporting content", () => {
     expect(business.phoneHref).toBe("tel:+919886844485");
   });
 
+  it("review link opens Google's write-a-review dialog for our Place ID", () => {
+    expect(business.googleReviewUrl).toBe(
+      `https://search.google.com/local/writereview?placeid=${business.googlePlaceId}`,
+    );
+    expect(business.googlePlaceId).toMatch(/^ChIJ/);
+  });
+
   it("no real personal sample data leaks into content", () => {
     const all = JSON.stringify({ devices, sixPromises, commonRepairs, steps, generalFaq });
     // the business phone/email are allowed only in business.ts contact fields

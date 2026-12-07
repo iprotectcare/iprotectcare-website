@@ -6,6 +6,7 @@ import { Reveal } from "@/components/ui/Reveal";
 import { Carousel } from "@/components/ui/Carousel";
 import { Button } from "@/components/ui/Button";
 import { GoogleG } from "@/components/ui/BrandIcons";
+import { business } from "@/content/business";
 
 function Stars({ rating, className = "size-4" }: { rating: number; className?: string }) {
   return (
@@ -31,9 +32,41 @@ function Stars({ rating, className = "size-4" }: { rating: number; className?: s
  * a Google Business Profile with reviews and the two env vars exist —
  * the page never shows an empty review block (spec §1).
  */
+function ReviewUsButton({ variant = "secondary" }: { variant?: "primary" | "secondary" }) {
+  return (
+    <Button
+      href={business.googleReviewUrl}
+      variant={variant}
+      target="_blank"
+      rel="noopener"
+      data-testid="review-us"
+    >
+      <GoogleG className="size-4" />
+      Review us on Google
+    </Button>
+  );
+}
+
 export async function GoogleReviews() {
   const data = await getGoogleReviews();
-  if (!data) return null;
+
+  // No reviews to show yet: a compact ask instead of an empty review block.
+  if (!data) {
+    return (
+      <Section id="reviews" tone="raised">
+        <Reveal>
+          <div className="flex flex-wrap items-center justify-between gap-6">
+            <SectionHeading
+              eyebrow="Reviews"
+              title="Repaired with us?"
+              sub="A quick Google review helps other people in Koramangala find honest repairs."
+            />
+            <ReviewUsButton variant="primary" />
+          </div>
+        </Reveal>
+      </Section>
+    );
+  }
 
   return (
     <Section id="reviews" tone="raised">
@@ -56,11 +89,14 @@ export async function GoogleReviews() {
                 </span>
               </div>
             </div>
-            {data.mapsUri && (
-              <Button href={data.mapsUri} variant="ghost" target="_blank" rel="noopener">
-                See all reviews on Google →
-              </Button>
-            )}
+            <div className="flex flex-wrap items-center gap-2">
+              <ReviewUsButton />
+              {data.mapsUri && (
+                <Button href={data.mapsUri} variant="ghost" target="_blank" rel="noopener">
+                  See all reviews on Google →
+                </Button>
+              )}
+            </div>
           </div>
         </div>
       </Reveal>

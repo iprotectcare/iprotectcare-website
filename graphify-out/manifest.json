@@ -210,9 +210,9 @@
     "semantic_hash": ""
   },
   "src/components/sections/GoogleReviews.tsx": {
-    "mtime": 1788625102.8410516,
-    "seen": 1796291763.163449,
-    "ast_hash": "06b754d1b2a2f1296e0aecfadf1473bf",
+    "mtime": 1796666197.0574508,
+    "seen": 1796666250.303334,
+    "ast_hash": "4b61049a69ec75a4676644a5a0bb70cd",
     "semantic_hash": ""
   },
   "src/components/sections/Hero.tsx": {
@@ -306,9 +306,9 @@
     "semantic_hash": ""
   },
   "src/content/business.ts": {
-    "mtime": 1796659348.241874,
-    "seen": 1796659350.500263,
-    "ast_hash": "14ba7980f8614bc4d0f882d08f7c137d",
+    "mtime": 1796666197.057034,
+    "seen": 1796666250.303344,
+    "ast_hash": "51c39583cbbe88ffb0d1905e6c00b477",
     "semantic_hash": ""
   },
   "src/content/devices/index.ts": {
@@ -444,9 +444,9 @@
     "semantic_hash": ""
   },
   "tests/unit/content.test.ts": {
-    "mtime": 1788623554.3981192,
-    "seen": 1796291763.163467,
-    "ast_hash": "f655aa8e9cf49d0ead570c81162b3f1b",
+    "mtime": 1796666197.0578074,
+    "seen": 1796666250.303361,
+    "ast_hash": "ce43cc58d018a478e52a33f9a957461a",
     "semantic_hash": ""
   },
   "tests/unit/google-reviews.test.ts": {
@@ -819,6 +819,12 @@
     "mtime": 1796296677.8306816,
     "seen": 1796659350.500316,
     "ast_hash": "28a821d8256e88ea0382aa89ae98c0de",
+    "semantic_hash": ""
+  },
+  "tests/e2e/reviews.spec.ts": {
+    "mtime": 1796666204.7691376,
+    "seen": 1796666250.303359,
+    "ast_hash": "362cb2fd0c2602d767133f7bedd42fd1",
     "semantic_hash": ""
   },
   "package-lock.json": {

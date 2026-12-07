@@ -1,17 +1,17 @@
 # Graph Report - iprotectcare-website  (2026-12-07)
 
 ## Corpus Check
-- 101 files · ~32,887 words
+- 102 files · ~33,083 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 3 file(s) not represented in the graph (top: (none) 2, .example 1)
 
 ## Summary
-- 433 nodes · 966 edges · 29 communities (20 shown, 9 thin omitted)
+- 435 nodes · 975 edges · 28 communities (20 shown, 8 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 12 edges (avg confidence: 0.92)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `16cff883`
+- Built from commit: `b9c1f082`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -43,16 +43,15 @@
 - postcss.config.mjs
 - Hero repair video + new brand banner — design
 - Review Focus
-- testimonials.ts
 - 2026-12-07.md
 
 ## God Nodes (most connected - your core abstractions)
 1. `Section()` - 36 edges
 2. `SectionHeading()` - 34 edges
 3. `Reveal()` - 29 edges
-4. `business` - 23 edges
+4. `business` - 24 edges
 5. `next` - 23 edges
-6. `Button()` - 20 edges
+6. `Button()` - 21 edges
 7. `react` - 20 edges
 8. `Icon()` - 18 edges
 9. `Home()` - 16 edges
@@ -73,27 +72,27 @@
 ## Import Cycles
 - None detected.
 
-## Communities (29 total, 9 thin omitted)
+## Communities (28 total, 8 thin omitted)
 
 ### Community 0 - "Section"
-Cohesion: 0.13
-Nodes (43): 2026-12-03, AboutPage(), metadata, BookPage(), metadata, ContactPage(), metadata, DevicePage() (+35 more)
+Cohesion: 0.12
+Nodes (44): 2026-12-03, AboutPage(), metadata, ContactPage(), metadata, DevicePage(), dynamicParams, Params (+36 more)
 
 ### Community 1 - "next"
 Cohesion: 0.11
 Nodes (19): nextConfig, next, metadata, RootLayout(), metadata, metadata, AnimatedLogo(), Footer() (+11 more)
 
 ### Community 2 - "BookRepairForm.tsx"
-Cohesion: 0.10
-Nodes (25): zod@^3.25.76, vitest@^5.0.0, vitest, zod, POST(), requestSchema, formSchema, FormValues (+17 more)
+Cohesion: 0.09
+Nodes (26): zod@^3.25.76, zod, POST(), requestSchema, BookPage(), metadata, BookRepairForm(), formSchema (+18 more)
 
 ### Community 3 - "iProtectCare Website — Design Spec"
 Cohesion: 0.07
 Nodes (28): 10. Performance, 11. Accessibility, 12. Testing, 13. Deployment, 14. Open items before launch, 1. Purpose, 2. Business details, 3. Decisions taken (+20 more)
 
 ### Community 4 - "package.json"
-Cohesion: 0.12
-Nodes (22): devDependencies, eslint@^9, eslint-config-next@15.5.25, tailwindcss@^4, @tailwindcss/postcss@^4, @types/node@^24.13.3, @types/react@^19, @types/react-dom@^19 (+14 more)
+Cohesion: 0.13
+Nodes (20): devDependencies, eslint@^9, eslint-config-next@15.5.25, tailwindcss@^4, @tailwindcss/postcss@^4, @types/node@^24.13.3, @types/react@^19, @types/react-dom@^19 (+12 more)
 
 ### Community 5 - "iProtectCare Website"
 Cohesion: 0.08
@@ -120,8 +119,8 @@ Cohesion: 0.15
 Nodes (12): Hero(), AnchorProps, CommonProps, NativeProps, Size, sizes, Variant, variants (+4 more)
 
 ### Community 11 - "react"
-Cohesion: 0.27
-Nodes (7): embla-carousel-autoplay, embla-carousel-react, motion, react, BrandIntro(), INTRO_DONE_EVENT, LOCKUP
+Cohesion: 0.36
+Nodes (6): embla-carousel-autoplay, embla-carousel-react, motion, react, INTRO_DONE_EVENT, LOCKUP
 
 ### Community 12 - "1. What Apple actually does (observed, not guessed)"
 Cohesion: 0.17
@@ -132,8 +131,8 @@ Cohesion: 0.14
 Nodes (14): dependencies, embla-carousel-autoplay@^8.6.0, embla-carousel-react@^8.6.0, geist@^1.7.2, @hookform/resolvers@^5.9.1, motion@^13.2.0, next@15.5.25, react@19.1.0 (+6 more)
 
 ### Community 15 - "google-reviews.ts"
-Cohesion: 0.29
-Nodes (6): getGoogleReviews(), GoogleReview, GoogleReviewData, PlacesResponse, previewData, apiResponse
+Cohesion: 0.17
+Nodes (10): vite-tsconfig-paths@^6.1.1, vitest@^5.0.0, vite-tsconfig-paths, vitest, getGoogleReviews(), GoogleReview, GoogleReviewData, PlacesResponse (+2 more)
 
 ### Community 16 - "eslint.config.mjs"
 Cohesion: 0.22
@@ -156,7 +155,7 @@ Cohesion: 0.29
 Nodes (6): Global Constraints, Hero Repair Video + White Banner Implementation Plan, Review Focus, Task 1: Compressed video + poster, Task 2: Hero option A, Task 3: White banner
 
 ## Knowledge Gaps
-- **9 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **8 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -164,14 +163,14 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `next` connect `next` to `Section`, `BookRepairForm.tsx`, `package.json`, `index.ts`, `Button.tsx`, `dependencies`?**
   _High betweenness centrality (0.101) - this node is a cross-community bridge._
 - **Should `Section` be split into smaller, more focused modules?**
-  _Cohesion score 0.13053613053613053 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.12437810945273632 - nodes in this community are weakly interconnected._
 - **Why does `react` connect `react` to `Section`, `next`, `BookRepairForm.tsx`, `package.json`, `Button.tsx`, `dependencies`?**
   _High betweenness centrality (0.048) - this node is a cross-community bridge._
 - **Should `next` be split into smaller, more focused modules?**
-  _Cohesion score 0.11149825783972125 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.11219512195121951 - nodes in this community are weakly interconnected._
 - **Should `BookRepairForm.tsx` be split into smaller, more focused modules?**
-  _Cohesion score 0.10476190476190476 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09446693657219973 - nodes in this community are weakly interconnected._
 - **Should `iProtectCare Website — Design Spec` be split into smaller, more focused modules?**
   _Cohesion score 0.07142857142857142 - nodes in this community are weakly interconnected._
 - **Should `package.json` be split into smaller, more focused modules?**
-  _Cohesion score 0.11594202898550725 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.13333333333333333 - nodes in this community are weakly interconnected._

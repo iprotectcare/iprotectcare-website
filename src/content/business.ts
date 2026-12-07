@@ -26,6 +26,11 @@ export const business = {
   instagramUrl: "https://www.instagram.com/iprotect_care",
   instagramHandle: "@iprotect_care",
   domain: "https://www.iprotectcare.com",
+  /** Google Business Profile Place ID (public, not a secret). */
+  googlePlaceId: "ChIJLfyY2E4UrjsRVq4AjI7zgRY",
+  /** Opens Google's "write a review" dialog for the shop. */
+  googleReviewUrl:
+    "https://search.google.com/local/writereview?placeid=ChIJLfyY2E4UrjsRVq4AjI7zgRY",
 } as const;
 
 export const disclaimer =
