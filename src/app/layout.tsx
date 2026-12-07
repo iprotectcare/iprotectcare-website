@@ -10,6 +10,10 @@ import "./globals.css";
 
 const themeInit = `try{var t=localStorage.getItem("theme");if(t!=="light"&&t!=="dark"){t=matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"}document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t}catch(e){}`;
 
+// Brand intro (homepage, once per tab session, never for reduced motion).
+// Runs before first paint so the hero never flashes ahead of the intro.
+const introInit = `try{if(location.pathname==="/"&&!sessionStorage.getItem("introSeen")&&!matchMedia("(prefers-reduced-motion: reduce)").matches){sessionStorage.setItem("introSeen","1");document.documentElement.dataset.intro="play"}}catch(e){}`;
+
 export const metadata: Metadata = {
   metadataBase: new URL(business.domain),
   title: {
@@ -33,6 +37,7 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning className={GeistSans.variable}>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInit }} />
+        <script dangerouslySetInnerHTML={{ __html: introInit }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessJsonLd()) }}

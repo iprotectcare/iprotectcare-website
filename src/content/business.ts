@@ -25,7 +25,7 @@ export const business = {
   mapsUrl: "https://www.google.com/maps/search/?api=1&query=iProtectCare+Koramangala+Bengaluru",
   instagramUrl: "https://www.instagram.com/iprotect_care",
   instagramHandle: "@iprotect_care",
-  domain: "https://www.iprotectcare.in",
+  domain: "https://www.iprotectcare.com",
 } as const;
 
 export const disclaimer =

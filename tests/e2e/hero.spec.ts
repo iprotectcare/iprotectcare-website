@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./fixtures";
 
 test.describe("hero video", () => {
   test("hero video is silent, looping and inline", async ({ page }) => {

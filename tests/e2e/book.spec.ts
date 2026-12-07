@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./fixtures";
 
 test.describe("Book-a-Repair form", () => {
   test("happy path: submit → success state → correct WhatsApp link", async ({ page }) => {

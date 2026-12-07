@@ -1,4 +1,4 @@
-import { expect, test } from "@playwright/test";
+import { expect, test } from "./fixtures";
 
 test.describe("mobile", () => {
   test.skip(({ isMobile }) => !isMobile, "mobile project only");

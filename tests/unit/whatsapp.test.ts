@@ -31,7 +31,7 @@ describe("buildWhatsAppMessage", () => {
         "*Email:* jane.doe@example.com",
         "*Address:* 5th Block, Koramangala — 560034",
         "",
-        "_Sent from iprotectcare.in_",
+        "_Sent from iprotectcare.com_",
       ].join("\n"),
     );
   });

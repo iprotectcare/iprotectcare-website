@@ -21,7 +21,7 @@ export function buildWhatsAppMessage(b: Booking): string {
     b.email ? `*Email:* ${b.email}` : undefined,
     addressLine,
     "",
-    "_Sent from iprotectcare.in_",
+    "_Sent from iprotectcare.com_",
   ];
 
   return lines.filter((l): l is string => l !== undefined).join("\n");

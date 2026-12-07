@@ -65,13 +65,16 @@ function doPost(e) {
   // Date/time formatted here in Asia/Kolkata — Vercel runs UTC (spec §8).
   var tz = 'Asia/Kolkata';
   var now = new Date();
+  // Leading ' forces plain text: stops "+91 …" phones showing #ERROR! and
+  // blocks formula injection (a customer typing =HYPERLINK(…) in a field).
+  function txt(v) { return v == null || v === '' ? '' : "'" + String(v); }
   SpreadsheetApp.getActiveSpreadsheet().getSheets()[0].appendRow([
-    data.timestamp || now.toISOString(),
+    txt(data.timestamp || now.toISOString()),
     Utilities.formatDate(now, tz, 'dd MMM yyyy'),
     Utilities.formatDate(now, tz, 'HH:mm'),
-    data.device, data.model, data.issue, data.notes,
-    data.name, data.phone, data.email,
-    data.address, data.pin, data.consent, data.sourcePage
+    txt(data.device), txt(data.model), txt(data.issue), txt(data.notes),
+    txt(data.name), txt(data.phone), txt(data.email),
+    txt(data.address), txt(data.pin), txt(data.consent), txt(data.sourcePage)
   ]);
   return ContentService.createTextOutput(JSON.stringify({ ok: true }))
     .setMimeType(ContentService.MimeType.JSON);
@@ -82,6 +85,7 @@ function doPost(e) {
 Script properties → Add script property**. Name: `SHARED_SECRET`, value: the
 string from step 2. Save.
 
+1uC-FRO9SHSlaPMxW3j2f_Azb1zis3m3ZiQ-SUfW2zbS-o1Yw0uTO7_C1
 **d. Deploy.** **Deploy → New deployment → type: Web app.** Execute as:
 **Me**. Who has access: **Anyone** (the shared secret is the actual gate).
 Click Deploy, authorize when asked, and copy the **Web app URL** ending in
@@ -96,6 +100,10 @@ curl -sL -X POST "https://script.google.com/macros/s/XXXX/exec" \
 ```
 
 Expect `{"ok":true}` and a new row in the Sheet. Delete the test row after.
+
+> Don't add `-X POST`: Apps Script answers with a redirect, and forcing POST
+> on the redirected URL returns a Google Drive "file not found" page. With
+> `-d` alone curl POSTs first, then follows the redirect with GET.
 
 > Editing the script later? Use **Deploy → Manage deployments → edit → new
 > version** — creating a brand-new deployment changes the URL.

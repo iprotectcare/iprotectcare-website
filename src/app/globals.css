@@ -105,3 +105,24 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- brand intro (see BrandIntro.tsx, introInit in layout.tsx) ---------- */
+html:not([data-intro]) .brand-intro {
+  display: none;
+}
+html[data-intro] body {
+  overflow: hidden;
+}
+html[data-intro] [data-site-logo] {
+  opacity: 0;
+}
+/* failsafe: if the intro script never takes over, get out of the way */
+html[data-intro] .brand-intro {
+  animation: brand-intro-failsafe 0s 14s forwards;
+}
+@keyframes brand-intro-failsafe {
+  to {
+    visibility: hidden;
+    pointer-events: none;
+  }
+}

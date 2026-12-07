@@ -1,4 +1,4 @@
-import { BrandBanner } from "@/components/sections/BrandBanner";
+import { BrandIntro } from "@/components/sections/BrandIntro";
 import { Hero } from "@/components/sections/Hero";
 import { DeviceGrid } from "@/components/sections/DeviceGrid";
 import { RepairCarousel } from "@/components/sections/RepairCarousel";
@@ -16,8 +16,8 @@ import { BookRepairForm } from "@/components/forms/BookRepairForm";
 export default function Home() {
   return (
     <>
+      <BrandIntro />
       <Hero />
-      <BrandBanner />
       <DeviceGrid />
       <RepairCarousel />
       <Gallery />

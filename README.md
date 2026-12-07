@@ -2,7 +2,7 @@
 
 Marketing and lead-capture website for **iProtectCare** — an independent Apple
 device repair shop in Koramangala, Bengaluru (established 2026). Live domain:
-[www.iprotectcare.in](https://www.iprotectcare.in).
+[www.iprotectcare.com](https://www.iprotectcare.com).
 
 Statically generated Next.js site: a cinematic homepage, five device pages
 driven by one template, and a Book-a-Repair form that logs the lead to a
