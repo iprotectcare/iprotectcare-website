@@ -306,9 +306,9 @@
     "semantic_hash": ""
   },
   "src/content/business.ts": {
-    "mtime": 1796666197.057034,
-    "seen": 1796666250.303344,
-    "ast_hash": "51c39583cbbe88ffb0d1905e6c00b477",
+    "mtime": 1796667025.5949843,
+    "seen": 1796667031.996744,
+    "ast_hash": "8831cd1a58ba0134fb085b9f85a16a6f",
     "semantic_hash": ""
   },
   "src/content/devices/index.ts": {
@@ -444,9 +444,9 @@
     "semantic_hash": ""
   },
   "tests/unit/content.test.ts": {
-    "mtime": 1796666197.0578074,
-    "seen": 1796666250.303361,
-    "ast_hash": "ce43cc58d018a478e52a33f9a957461a",
+    "mtime": 1796667025.5990098,
+    "seen": 1796667031.996759,
+    "ast_hash": "097801b44830333fb0d2316110237d65",
     "semantic_hash": ""
   },
   "tests/unit/google-reviews.test.ts": {
@@ -780,9 +780,9 @@
     "semantic_hash": ""
   },
   "history/2026-12-07.md": {
-    "mtime": 1796661137.3194926,
-    "seen": 1796665111.2599711,
-    "ast_hash": "b63b5a7f0f60783a35a48400a6be5761",
+    "mtime": 1796666250.3353448,
+    "seen": 1796667031.996771,
+    "ast_hash": "7971944be268a119cf65d7c78d888f22",
     "semantic_hash": ""
   },
   "public/videos/logo-poster.jpg": {

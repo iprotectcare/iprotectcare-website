@@ -78,7 +78,7 @@ describe("supporting content", () => {
 
   it("business details match the spec", () => {
     expect(business.phone).toBe("+91 98868 44485");
-    expect(business.email).toBe("iprotectcaretechnology@gmail.com");
+    expect(business.email).toBe("service@iprotectcare.com");
     expect(business.established).toBe(2026);
     expect(business.phoneHref).toBe("tel:+919886844485");
   });
@@ -94,6 +94,6 @@ describe("supporting content", () => {
     const all = JSON.stringify({ devices, sixPromises, commonRepairs, steps, generalFaq });
     // the business phone/email are allowed only in business.ts contact fields
     expect(all).not.toContain("98868");
-    expect(all).not.toContain("@gmail.com");
+    expect(all).not.toContain(business.email);
   });
 });

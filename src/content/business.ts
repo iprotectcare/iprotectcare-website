@@ -16,7 +16,7 @@ export const business = {
   phoneHref: "tel:+919886844485",
   /** Digits only, for wa.me links. Confirmed same as phone (owner, 2026-09-05). */
   whatsappNumber: "919886844485",
-  email: "iprotectcaretechnology@gmail.com",
+  email: "service@iprotectcare.com",
   /** Confirmed 7 days (owner, 2026-09-05). */
   hoursLine: "9:30 AM – 9:30 PM, all days",
   hoursOpen: "09:30",
