@@ -22,10 +22,11 @@ test.describe("theme", () => {
     await page.goto("/");
     await expect(page.getByRole("heading", { name: "Your Apple device, fixed right." })).toBeVisible();
     await expect(page.getByText("Six promises, kept from day one")).toBeVisible();
-    // the hero video shows its still frame and never autoplays
+    // the hero video keeps its still frame: the server HTML autoplays (so it
+    // works without JS), and the script pauses it for reduced motion
     const video = page.locator('video[aria-label*="repair"]');
     await expect(video).toHaveAttribute("poster", "/videos/hero-repair-poster.jpg");
-    await expect(video).not.toHaveAttribute("autoplay", /.*/);
+    await expect.poll(() => video.evaluate((v: HTMLVideoElement) => v.paused)).toBe(true);
     await context.close();
   });
 });
