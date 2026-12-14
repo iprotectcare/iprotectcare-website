@@ -22,7 +22,11 @@ export const business = {
   hoursOpen: "09:30",
   hoursClose: "21:30",
   established: 2026,
-  mapsUrl: "https://www.google.com/maps/search/?api=1&query=iProtectCare+Koramangala+Bengaluru",
+  /** Opens the shop's own Google Maps listing (by Place ID), not a search. */
+  mapsUrl:
+    "https://www.google.com/maps/search/?api=1&query=iProtectCare+Koramangala+Bengaluru&query_place_id=ChIJLfyY2E4UrjsRVq4AjI7zgRY",
+  /** Canonical Maps link for structured data (schema.org hasMap). */
+  googleMapsPlaceUrl: "https://www.google.com/maps/place/?q=place_id:ChIJLfyY2E4UrjsRVq4AjI7zgRY",
   instagramUrl: "https://www.instagram.com/iprotect_care",
   instagramHandle: "@iprotect_care",
   domain: "https://www.iprotectcare.com",

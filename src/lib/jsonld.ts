@@ -6,8 +6,10 @@ export function localBusinessJsonLd() {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
+    "@id": `${business.domain}/#business`,
     name: business.name,
     url: business.domain,
+    hasMap: business.googleMapsPlaceUrl,
     logo: `${business.domain}/images/logo.png`,
     image: `${business.domain}/images/banner.png`,
     sameAs: [business.instagramUrl],

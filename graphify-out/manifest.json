@@ -120,9 +120,9 @@
     "semantic_hash": ""
   },
   "src/app/sitemap.ts": {
-    "mtime": 1788601001.8853374,
-    "seen": 1796291763.163442,
-    "ast_hash": "f77b9dc8cd06fb6fbd6605dfd321bafd",
+    "mtime": 1797273974.5808349,
+    "seen": 1797274176.1173398,
+    "ast_hash": "bf7e4f795eba9e01ee48b38327320301",
     "semantic_hash": ""
   },
   "src/app/terms/page.tsx": {
@@ -306,9 +306,9 @@
     "semantic_hash": ""
   },
   "src/content/business.ts": {
-    "mtime": 1796667025.5949843,
-    "seen": 1796667031.996744,
-    "ast_hash": "8831cd1a58ba0134fb085b9f85a16a6f",
+    "mtime": 1797273974.5812087,
+    "seen": 1797274176.11736,
+    "ast_hash": "05ac53e334a73a0ad73c5ab1396ae090",
     "semantic_hash": ""
   },
   "src/content/devices/index.ts": {
@@ -390,9 +390,9 @@
     "semantic_hash": ""
   },
   "src/lib/jsonld.ts": {
-    "mtime": 1788619004.9333048,
-    "seen": 1796291763.1634629,
-    "ast_hash": "aec5ce3f6b26e85de0349ee1efb6d9c5",
+    "mtime": 1797273974.581033,
+    "seen": 1797274176.117368,
+    "ast_hash": "352f85882a64f183dc17c8b0e25f9e71",
     "semantic_hash": ""
   },
   "src/lib/notify.ts": {
@@ -843,6 +843,18 @@
     "mtime": 1796811972.8078768,
     "seen": 1796812139.2826371,
     "ast_hash": "1703fb5607d08afa8ba81ced5390780c",
+    "semantic_hash": ""
+  },
+  "tests/unit/seo.test.ts": {
+    "mtime": 1797273974.42037,
+    "seen": 1797274176.1173792,
+    "ast_hash": "9674fb960f30ac342fd5037ac91e144e",
+    "semantic_hash": ""
+  },
+  "history/2026-12-09.md": {
+    "mtime": 1796812139.3176732,
+    "seen": 1797274176.1173928,
+    "ast_hash": "880e41da2aad7209c7ceea6e88fce624",
     "semantic_hash": ""
   },
   "package-lock.json": {

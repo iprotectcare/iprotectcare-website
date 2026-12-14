@@ -9,8 +9,8 @@
   "7": "File Structure",
   "8": "compilerOptions",
   "9": "index.ts",
-  "10": "Button.tsx",
-  "11": "react",
+  "10": "react",
+  "11": "vite-tsconfig-paths",
   "12": "1. What Apple actually does (observed, not guessed)",
   "13": "dependencies",
   "14": "@playwright/test",
@@ -28,5 +28,6 @@
   "26": "Review Focus",
   "27": "Page works even when JavaScript fails — design (small change)",
   "28": "2026-12-07.md",
-  "29": "Page Works Without JavaScript — Implementation Plan"
+  "29": "Page Works Without JavaScript — Implementation Plan",
+  "30": "2026-12-09.md"
 }
